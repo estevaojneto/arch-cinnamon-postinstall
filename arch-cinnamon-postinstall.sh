@@ -834,6 +834,10 @@ if ((${#old_pamac[@]})); then
     fi
 fi
 
+# Install rebuild-detector alongside Pamac. It provides checkrebuild and a
+# pacman post-transaction hook that detects packages affected by library upgrades.
+pac_try rebuild-detector
+
 # pamac-all provides integration for official repositories, AUR, Flatpak and Snap.
 # Its dependencies include the Snap daemon.
 if $pamac_ready; then
