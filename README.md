@@ -75,6 +75,7 @@ All optional applications are selected by default. Before installation, an inter
 
 **Software management**
 - Pamac (`pamac-all` from the AUR), with support for official repositories, AUR, Flatpak and Snap.
+- `rebuild-detector`, installed alongside Pamac. Its pacman hook checks for packages affected by library upgrades; run `checkrebuild -v` for diagnostic details.
 
 ### Pamac and software sources
 
